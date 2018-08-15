@@ -1,0 +1,1 @@
+boredbutton is a program you can run whenever you're bored. This wiki contains all information about the inner workings of the program.
