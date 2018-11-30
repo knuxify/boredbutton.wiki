@@ -1,1 +1,5 @@
-boredbutton is a program you can run whenever you're bored. This wiki contains all information about the inner workings of the program.
+# boredbutton wiki
+This is a wiki dedicated to the inner workings of boredbutton, the ultimate anti-boredom utility.
+
+## Useful links:
+(add this later)
