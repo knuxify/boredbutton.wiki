@@ -5,7 +5,7 @@ Handles the arguments passed to the program, like ``bored setup`` or ``bored --d
 ### bored
 Main project file. Contains all the includes, some basic variables, and cool info.
 
-### boredsetup.sh
+### setupmenu.sh
 The file responsible for the ``bored setup`` menu. All the actual commands and functions are in ``functions.sh``.
 
 ### checks.sh
@@ -28,3 +28,6 @@ The installer/builder.
 
 ### README.md
 The readme. Pretty self-explainatory.
+
+### updater.sh
+The updater.
